@@ -1,1 +1,1 @@
-![HR Analytics Dashboard](images/hr-dashboard.png)
+![HR Analytics Dashboard](hr-dashboard.png)
